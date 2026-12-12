@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RingLight Studio</string>
+    <string name="tile_label">Ring Light</string>
+    <string name="notif_listener_label">RingLight notification flash</string>
+    <string name="channel_name">Ring light running</string>
+</resources>
